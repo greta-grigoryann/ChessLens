@@ -1,0 +1,9 @@
+chess
+zstandard
+requests
+numpy
+pandas
+matplotlib
+scikit-learn
+lightgbm
+ipywidgets
